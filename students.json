@@ -1,0 +1,42 @@
+[
+    {
+        "student_id": "1",
+        "name": "anushka",
+        "age": 23,
+        "course": "cse",
+        "email": "anushka@gmail.com",
+        "marks": 89.0
+    },
+    {
+        "student_id": "2",
+        "name": "riya ",
+        "age": 22,
+        "course": "cse",
+        "email": "riya22@gmail.com",
+        "marks": 89.0
+    },
+    {
+        "student_id": "3",
+        "name": "raj",
+        "age": 21,
+        "course": "entc",
+        "email": "raj267@gmail.com",
+        "marks": 87.0
+    },
+    {
+        "student_id": "4",
+        "name": "shreeraj",
+        "age": 23,
+        "course": "entc",
+        "email": "shree@gmail.com",
+        "marks": 87.0
+    },
+    {
+        "student_id": "5",
+        "name": "jay",
+        "age": 21,
+        "course": "cse",
+        "email": "jay22@gmail.com",
+        "marks": 86.0
+    }
+]
